@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Выберите город:"
+        android:textSize="18sp" />
+
+    <Spinner
+        android:id="@+id/citySpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Выберите период:"
+        android:textSize="18sp" />
+
+    <RadioGroup
+        android:id="@+id/periodRadioGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp">
+
+        <RadioButton
+            android:id="@+id/radioToday"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Сегодня" />
+
+        <RadioButton
+            android:id="@+id/radioTomorrow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Завтра" />
+
+        <RadioButton
+            android:id="@+id/radio3Days"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="На 3 дня" />
+
+        <RadioButton
+            android:id="@+id/radio10Days"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="На 10 дней" />
+
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/startButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Запустить" />
+
+</LinearLayout>
